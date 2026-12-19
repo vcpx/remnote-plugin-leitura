@@ -1,0 +1,22 @@
+{
+  "author": "Muse (para Vinicius)",
+  "description": "Somente leitura: exporta flashcards e histórico de repetições em JSON para análise de lacunas de estudo.",
+  "enableOnMobile": false,
+  "id": "muse_leitura_flashcards",
+  "manifestVersion": 1,
+  "name": "Muse — Leitura de Flashcards",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "level": "Read",
+      "type": "All"
+    }
+  ],
+  "unlisted": true,
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "repoUrl": "https://github.com/vcpx/remnote-plugin-leitura"
+}
