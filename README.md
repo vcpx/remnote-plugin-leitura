@@ -112,11 +112,9 @@ Notas:
   documentação do SDK).
 - Plugin desktop/web (`enableOnMobile: false`).
 
-> Nota sobre o manifest: o validador do SDK exige um `repoUrl` com URL
-> válida. Como este é um plugin pessoal, sem repositório público, o campo
-> aponta para a documentação oficial de plugins
-> (`https://plugins.remnote.com`) apenas para satisfazer o schema. Ele não
-> é um repositório deste plugin e o plugin não foi submetido ao marketplace.
+> Nota sobre o manifest: o `repoUrl` aponta para este repositório público
+> (https://github.com/vcpx/remnote-plugin-leitura), como o RemNote exige
+> para revisão. O plugin é pessoal e não listado (`unlisted: true`).
 
 ## Desenvolvimento
 
